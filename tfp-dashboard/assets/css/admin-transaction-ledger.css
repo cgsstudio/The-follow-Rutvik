@@ -921,3 +921,22 @@ body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp
 body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-table tbody td:last-child .tfp-ledger-button:last-child {
   margin-right: 0 !important;
 }
+
+
+/* Explicitly paint the Refund action; the legacy --ledger-accent token is not defined in every admin wrapper. */
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-table tbody td:last-child a.tfp-ledger-button.is-primary {
+  display: inline-flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  border: 1px solid #08777a !important;
+  background: #08777a !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  text-decoration: none !important;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-table tbody td:last-child a.tfp-ledger-button.is-primary:hover {
+  border-color: #065f62 !important;
+  background: #065f62 !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
