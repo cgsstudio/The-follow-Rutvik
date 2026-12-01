@@ -1215,3 +1215,43 @@ body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-cohort-sch
 body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-cohort-schedule-table tbody tr:last-child td{
   border-bottom:1px solid #e6e8e9;
 }
+
+
+/* Mobile cohort detail: use the shared Admin Console bar only (avoid duplicate menu row). */
+@media (max-width: 991px) {
+  body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-main > .tfp-admin-cohort-mobile-toggle {
+    display: none !important;
+  }
+
+  body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-mobilebar {
+    display: flex !important;
+    min-height: 48px;
+  }
+
+  body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-breadcrumb {
+    display: flex;
+    flex-wrap: nowrap !important;
+    align-items: center;
+    gap: 6px 8px;
+    min-width: 0;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-breadcrumb::-webkit-scrollbar {
+    display: none;
+  }
+
+  body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-breadcrumb strong {
+    flex: 0 1 auto;
+    min-width: 0;
+    max-width: 48vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
