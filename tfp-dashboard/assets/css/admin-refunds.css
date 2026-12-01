@@ -380,3 +380,25 @@ body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-refund-action-icon {
   stroke-linejoin: round !important;
   vertical-align: middle !important;
 }
+
+
+/* Match the supplied Vector-2 calendar icon used across the Payments sections. */
+body.tfp-admin-payments-view .tfp-refund-dashboard input[type="date"] {
+  box-sizing: border-box !important;
+  padding-right: 34px !important;
+  background-color: #fff !important;
+}
+body.tfp-admin-payments-view .tfp-refund-dashboard input[type="date"]::-webkit-calendar-picker-indicator {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  width: 18px !important;
+  min-width: 18px !important;
+  height: 18px !important;
+  margin: 0 2px 0 6px !important;
+  padding: 0 !important;
+  cursor: pointer !important;
+  color: transparent !important;
+  background: url("https://thefollowproject.com/thefollowprojectstaging/wp-content/uploads/2026/11/Vector-2.png") center / contain no-repeat !important;
+  filter: none !important;
+}
