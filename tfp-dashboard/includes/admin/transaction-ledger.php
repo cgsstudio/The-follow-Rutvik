@@ -26,7 +26,7 @@ function tfp_admin_transaction_ledger_money($amount, $currency = '') {
 function tfp_admin_transaction_ledger_order_rows($args) {
     if (!function_exists('wc_get_orders')) { return ['orders' => [], 'total' => 0, 'pages' => 0]; }
     $query = [
-        'limit' => 10,
+        'limit' => 4,
         'page' => max(1, absint($args['page'] ?? 1)),
         'paginate' => true,
         'orderby' => 'date',
@@ -220,7 +220,7 @@ function tfp_admin_transaction_ledger_render($embedded = false) {
                     <article class="is-refund"><span><?php esc_html_e('Refunds (30d)', 'tfp-dashboard'); ?></span><strong><?php echo wp_kses_post(tfp_admin_transaction_ledger_money($refund_30)); ?></strong></article>
                 </section>
                 <section class="tfp-ledger-table-card">
-                    <div class="tfp-ledger-table-toolbar"><label><input type="checkbox" data-ledger-select-all> <?php esc_html_e('Select all on page', 'tfp-dashboard'); ?></label><span><?php echo esc_html(sprintf(__('Showing %1$d–%2$d of %3$d', 'tfp-dashboard'), $result['total'] ? (($filters['page'] - 1) * 10 + 1) : 0, min($filters['page'] * 10, $result['total']), $result['total'])); ?></span><a href="<?php echo esc_url($base_url); ?>"><?php esc_html_e('View All', 'tfp-dashboard'); ?></a></div>
+                    <div class="tfp-ledger-table-toolbar"><label><input type="checkbox" data-ledger-select-all> <?php esc_html_e('Select all on page', 'tfp-dashboard'); ?></label><span><?php echo esc_html(sprintf(__('Showing %1$d–%2$d of %3$d', 'tfp-dashboard'), $result['total'] ? (($filters['page'] - 1) * 4 + 1) : 0, min($filters['page'] * 4, $result['total']), $result['total'])); ?></span><a href="<?php echo esc_url($base_url); ?>"><?php esc_html_e('View All', 'tfp-dashboard'); ?></a></div>
                     <div class="tfp-ledger-table-scroll"><table class="tfp-ledger-table"><thead><tr><th></th><th><?php esc_html_e('Transaction ID', 'tfp-dashboard'); ?></th><th><?php esc_html_e('Date', 'tfp-dashboard'); ?></th><th><?php esc_html_e('User', 'tfp-dashboard'); ?></th><th><?php esc_html_e('Item / Product', 'tfp-dashboard'); ?></th><th><?php esc_html_e('Type', 'tfp-dashboard'); ?></th><th><?php esc_html_e('Status', 'tfp-dashboard'); ?></th><th><?php esc_html_e('Gross', 'tfp-dashboard'); ?></th><th><?php esc_html_e('Fees', 'tfp-dashboard'); ?></th><th><?php esc_html_e('Net', 'tfp-dashboard'); ?></th><th><?php esc_html_e('Action', 'tfp-dashboard'); ?></th></tr></thead><tbody>
                     <?php foreach ($orders as $order) :
                         if (!$order instanceof WC_Order) { continue; }
