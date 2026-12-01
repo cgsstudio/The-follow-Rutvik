@@ -1417,3 +1417,12 @@ body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-governance
   padding: 10px 0 !important;
   border-top: 1px solid #aeb5b7;
 }
+
+
+/* Tighten the Prerequisite Lock row's left and bottom spacing. */
+body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-governance-prerequisite {
+  margin-left: 0 !important;
+  margin-bottom: 0 !important;
+  padding-left: 0 !important;
+  padding-bottom: 4px !important;
+}
