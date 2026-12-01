@@ -1405,3 +1405,15 @@ body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-cohort-ros
   border-top: 1px solid #e1e3e4;
   box-sizing: border-box;
 }
+
+
+/* Prerequisite Lock row: equal vertical breathing room between the divider lines. */
+body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-governance-prerequisite {
+  display: flex;
+  align-items: center;
+  min-height: 40px;
+  box-sizing: border-box;
+  margin: 8px 0 0 !important;
+  padding: 10px 0 !important;
+  border-top: 1px solid #aeb5b7;
+}
