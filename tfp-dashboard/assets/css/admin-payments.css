@@ -949,3 +949,114 @@ body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-transactions
     padding: 16px 16px var(--tfp-layout-content-bottom, 32px);
   }
 }
+
+
+/* Final UI polish: tabs, icon/button hit areas, chart grid, borders and equal tile sizing. */
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-tabs {
+  gap: clamp(18px, 2vw, 30px);
+  align-items: stretch;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-tabs a,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-tabs a:first-child {
+  padding-left: 0;
+  padding-right: 0;
+  margin-right: 0;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-tabs a + a { margin-left: 0; }
+
+/* Keep icon-only and text buttons consistently padded and vertically centered. */
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content button,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .button,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content a.tfp-payments-details,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-payout-action,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-payout-primary-button,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-payout-secondary-button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 36px;
+  padding: 0 14px;
+  line-height: 1.2;
+  vertical-align: middle;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content button svg,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content a svg {
+  display: block;
+  flex: 0 0 auto;
+}
+
+/* Revenue chart: use vertical guide lines (not horizontal stripes). */
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-bars {
+  background-image: repeating-linear-gradient(
+    to right,
+    transparent 0,
+    transparent calc(25% - .5px),
+    #e3e6e6 calc(25% - .5px),
+    #e3e6e6 25%
+  ) !important;
+  background-size: 100% 100%;
+  border-bottom: 1px solid #d8dddd;
+  border-left: 0;
+}
+
+/* Avoid stacked/double borders; each container owns one consistent outline. */
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-page-heading {
+  border-bottom: 1px solid var(--tfp-dash-maroon, #570506);
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-panel,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-transactions,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payouts-table-card,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payout-detail {
+  border: 1px solid #d8dddd;
+  box-shadow: none;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-chart-grid {
+  align-items: stretch;
+  grid-auto-rows: 1fr;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-chart-grid > .tfp-payments-panel {
+  height: 100%;
+  min-height: 325px;
+  box-sizing: border-box;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-stat-grid,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payouts-stats {
+  align-items: stretch;
+  grid-auto-rows: 1fr;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-stat-grid > article,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payouts-stats > article {
+  height: 100%;
+  min-height: 82px;
+  box-sizing: border-box;
+}
+
+/* Keep actions on panel title rows aligned to the same vertical center. */
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-panel-heading,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-transactions-heading,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payout-subview-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-transactions-heading > div,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-transactions-heading > div form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-transactions-heading h2,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-panel-heading h2 {
+  margin: 0;
+  line-height: 1.3;
+}
+@media (max-width: 767px) {
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-tabs { gap: 18px; }
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-chart-grid > .tfp-payments-panel { min-height: 0; height: auto; }
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-transactions-heading,
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-panel-heading { align-items: flex-start; }
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-transactions-heading > div { flex-wrap: wrap; }
+}
