@@ -866,3 +866,86 @@ body.tfp-admin-payments-view .refund-demo-detail aside{background:#dfe3e3;border
 body.tfp-admin-payments-view .refund-demo-detail .tfp-refund-demo-icon{width:15px;height:15px;flex:0 0 15px;margin-right:8px;}
 body.tfp-admin-payments-view .refund-demo-final{min-height:205px}body.tfp-admin-payments-view .refund-demo-final h2{margin:0 0 8px;font-size:20px}body.tfp-admin-payments-view .refund-demo-final>small{color:#999}
 @media(max-width:700px){body.tfp-admin-payments-view .tfp-refund-demo-banner,body.tfp-admin-payments-view .refund-demo-detail header{align-items:flex-start;flex-direction:column}body.tfp-admin-payments-view .refund-demo-manual .twocol,body.tfp-admin-payments-view .refund-demo-detail .detailgrid{grid-template-columns:1fr}}
+
+/* Global Admin Dashboard alignment: Payments page shell, header, tabs and panels. */
+body.tfp-admin-dashboard-view.tfp-admin-payments-view {
+  background: var(--tfp-dash-bg, #fff);
+  color: var(--tfp-dash-text, #151411);
+  font-family: var(--tfp-dash-font, "Eudoxus Sans"), sans-serif;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-admin-main {
+  background: var(--tfp-dash-bg, #fff);
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-admin-breadcrumb {
+  min-height: clamp(38px, 2.7vw, 48px);
+  height: auto;
+  padding: 0 var(--tfp-layout-page-gutter, clamp(20px, 2.5vw, 36px));
+  box-sizing: border-box;
+  background: #ececec;
+  border-bottom: 1px solid rgba(0,0,0,.05);
+  font: 13px var(--tfp-dash-font, "Eudoxus Sans"), sans-serif;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-page-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: clamp(80px, 6vw, 110px);
+  padding: var(--tfp-space-3, 12px) var(--tfp-layout-page-gutter, clamp(20px, 2.5vw, 36px)) var(--tfp-space-4, 16px);
+  box-sizing: border-box;
+  border-bottom: 2px solid var(--tfp-dash-maroon, #570506);
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-page-heading h1 {
+  margin: 0 0 6px;
+  color: #171717;
+  font-size: clamp(28px, 2.3vw, 40px);
+  line-height: 1.15;
+  font-weight: 750;
+  letter-spacing: -.6px;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-page-heading p {
+  margin: 0;
+  color: #333;
+  font: 500 clamp(13px, .9vw, 15px)/1.45 "Lora", Georgia, serif;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content {
+  padding: var(--tfp-space-5, 20px) var(--tfp-layout-page-gutter, clamp(20px, 2.5vw, 36px)) var(--tfp-layout-content-bottom, 40px);
+  box-sizing: border-box;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-tabs {
+  min-height: 40px;
+  margin: 0 0 var(--tfp-space-5, 20px);
+  border-bottom: 1px solid var(--tfp-dash-border, #ddd);
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-tabs a {
+  min-height: 40px;
+  padding: 0 var(--tfp-space-3, 12px);
+  color: #a5a5a5;
+  font-size: 13px;
+  font-weight: 600;
+  border-bottom: 2px solid transparent;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-tabs a.is-active {
+  color: var(--tfp-dash-text, #151411);
+  border-color: var(--tfp-dash-teal, #00666e);
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-panel,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-transactions {
+  border-color: #d4d4d4;
+  border-radius: var(--tfp-dash-radius, 12px);
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0,0,0,.04);
+}
+@media (max-width: 767px) {
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-page-heading h1 { font-size: 26px; }
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content {
+    padding: 16px 16px var(--tfp-layout-content-bottom, 32px);
+  }
+}
