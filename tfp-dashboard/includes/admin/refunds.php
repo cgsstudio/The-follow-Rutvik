@@ -287,7 +287,7 @@ function tfp_admin_refunds_render_embedded() {
                             <td><?php echo esc_html($row['reason'] ?: '—'); ?></td>
                             <td><span class="tfp-refund-status"><?php echo esc_html($row['status']); ?></span></td>
                             <td class="tfp-refund-amount"><?php echo wp_kses_post(wc_price($row['amount'], ['currency' => $row['order']->get_currency()])); ?></td>
-                            <td class="tfp-refund-actions"><a class="tfp-refund-action is-issue" href="<?php echo esc_url($row['order']->get_edit_order_url()); ?>"><?php esc_html_e('Issue', 'tfp-dashboard'); ?></a><a class="tfp-refund-action" href="<?php echo esc_url(add_query_arg(['section' => 'refunds', 'refund_id' => $row['id']], tfp_admin_payments_url())); ?>"><?php esc_html_e('Details', 'tfp-dashboard'); ?></a></td>
+                            <td class="tfp-refund-actions"><a class="tfp-refund-action is-issue" href="<?php echo esc_url($row['order']->get_edit_order_url()); ?>"><span class="dashicons dashicons-money-alt" aria-hidden="true"></span><?php esc_html_e('Issue', 'tfp-dashboard'); ?></a><a class="tfp-refund-action" href="<?php echo esc_url(add_query_arg(['section' => 'refunds', 'refund_id' => $row['id']], tfp_admin_payments_url())); ?>"><span class="dashicons dashicons-visibility" aria-hidden="true"></span><?php esc_html_e('Details', 'tfp-dashboard'); ?></a></td>
                         </tr>
                     <?php endforeach; ?>
                     <?php if (!$rows) : ?><tr><td colspan="8" class="tfp-refund-empty"><?php esc_html_e('No refund records found for the selected filters.', 'tfp-dashboard'); ?></td></tr><?php endif; ?>
