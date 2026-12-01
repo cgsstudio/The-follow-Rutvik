@@ -895,11 +895,12 @@ body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp
 /* Keep both row actions visible: the Action column must have enough room for Details + Refund. */
 @media (min-width: 761px) {
   body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-table th:nth-child(5),
-  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-table td:nth-child(5) { width: 24% !important; }
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-table td:nth-child(5) { width: 30% !important; }
   body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-table th:nth-child(11),
   body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-table td:nth-child(11) {
-    width: 13% !important;
-    min-width: 132px !important;
+    width: 7.5% !important;
+    min-width: 126px !important;
+    max-width: 126px !important;
     white-space: nowrap !important;
   }
 }
