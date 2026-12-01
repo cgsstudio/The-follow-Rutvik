@@ -754,3 +754,24 @@ body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp
     grid-row: auto !important;
   }
 }
+
+
+/* Align transaction table card edges exactly with the revenue summary tiles in embedded Payments view. */
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content > .tfp-ledger-inner .tfp-ledger-table-card {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 0 var(--tfp-layout-section-gap, 24px) !important;
+  box-sizing: border-box !important;
+}
+@media (max-width: 1100px) {
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content > .tfp-ledger-inner .tfp-ledger-table-card {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+}
+@media (max-width: 767px) {
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content > .tfp-ledger-inner .tfp-ledger-table-card {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+}
