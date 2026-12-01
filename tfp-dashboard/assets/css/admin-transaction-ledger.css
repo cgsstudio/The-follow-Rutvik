@@ -595,3 +595,87 @@ body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content > .t
   body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content > .tfp-ledger-inner .tfp-ledger-filters { margin-bottom: 16px; }
   body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content > .tfp-ledger-inner .tfp-ledger-stats { gap: 10px; }
 }
+
+
+/* STRICT GLOBAL TABLE MATCH: embedded Payments Transactions must use the same table system as Student/Facilitator dashboards. */
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-ledger-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-ledger-table {
+  width: 100%;
+  min-width: 950px;
+  margin: 0 !important;
+  border: 0 !important;
+  border-collapse: collapse !important;
+  border-spacing: 0 !important;
+  background: #fff !important;
+  text-align: left;
+  font-family: "Eudoxus Sans", sans-serif !important;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-ledger-table th,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-ledger-table td {
+  padding: 12px 14px !important;
+  border: 0 !important;
+  border-bottom: 1px solid #E2E5E6 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  text-align: left !important;
+  vertical-align: middle !important;
+  background-image: none !important;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-ledger-table thead th {
+  background: #DFE3E4 !important;
+  color: #151411 !important;
+  font: 700 13px/130% "Eudoxus Sans", sans-serif !important;
+  white-space: nowrap;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-ledger-table tbody td {
+  background: #fff !important;
+  color: var(--tfp-dash-text, #151411) !important;
+  font: 500 10px/140% var(--tfp-dash-font-alt, Georgia, serif) !important;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-ledger-table tbody tr,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-ledger-table tbody tr:hover,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-ledger-table tbody tr.is-selected {
+  background: #fff !important;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-ledger-table tbody tr:last-child td {
+  border-bottom: 0 !important;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-ledger-table .tfp-ledger-id {
+  color: #151411 !important;
+  font: 700 12px/140% "Eudoxus Sans", sans-serif !important;
+  text-decoration: none;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-ledger-table td small {
+  margin-top: 3px;
+  color: var(--tfp-dash-muted, #777) !important;
+  font: 400 10px/140% var(--tfp-dash-font-alt, Georgia, serif) !important;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-ledger-table-card {
+  border: 1px solid #d8dddd !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+  overflow: hidden;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-ledger-table-toolbar {
+  min-height: 48px;
+  padding: 8px 14px;
+  border-bottom: 1px solid #E2E5E6;
+  box-sizing: border-box;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-ledger-table-toolbar a {
+  min-height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 12px;
+  border: 1px solid #d0d0d0;
+  border-radius: 7px;
+  background: #fff;
+  color: #151411;
+  font: 500 11px/1.2 "Eudoxus Sans", sans-serif;
+  text-decoration: none;
+}
