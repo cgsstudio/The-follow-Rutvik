@@ -1196,3 +1196,22 @@ body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-overview-v
   opacity:.72;
   cursor:default;
 }
+
+
+/* Cohort detail: extend the tab divider and keep the schedule card bottom edge visible. */
+body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-cohort-tabs{
+  display:flex;
+  width:100%;
+  max-width:100%;
+  align-self:stretch;
+  box-sizing:border-box;
+  border-bottom:1px solid #bfc2c3;
+}
+body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-cohort-schedule-panel{
+  border:1px solid #d1d1d1;
+  border-bottom:1px solid #d1d1d1;
+  box-shadow:inset 0 -1px 0 #d1d1d1;
+}
+body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-cohort-schedule-table tbody tr:last-child td{
+  border-bottom:1px solid #e6e8e9;
+}
