@@ -467,3 +467,21 @@ body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-refund-dashboard {
     padding: 12px 0 24px !important;
   }
 }
+
+/* Refund date fields: show one calendar icon only (the native picker indicator). */
+body.tfp-admin-payments-view .tfp-refund-dashboard .tfp-refund-date input[type="date"]{
+  background-image:none!important;
+  padding-right:8px!important;
+}
+body.tfp-admin-payments-view .tfp-refund-dashboard .tfp-refund-date input[type="date"]::-webkit-calendar-picker-indicator{
+  display:block!important;
+  visibility:visible!important;
+  opacity:1!important;
+  width:17px!important;
+  min-width:17px!important;
+  height:17px!important;
+  margin:0 1px 0 6px!important;
+  padding:0!important;
+  background:url("https://thefollowproject.com/thefollowprojectstaging/wp-content/uploads/2026/11/Vector-2.png") center/contain no-repeat!important;
+  cursor:pointer!important;
+}
