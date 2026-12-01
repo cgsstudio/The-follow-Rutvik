@@ -704,3 +704,53 @@ body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-ledger-table-card .tf
   align-items: center;
   gap: 8px;
 }
+
+
+/* Transaction detail: match the supplied actual design with two distinct right-side panels. */
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-detail-grid {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) 160px !important;
+  grid-template-rows: auto auto !important;
+  align-items: start !important;
+  column-gap: 18px !important;
+  row-gap: 10px !important;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-detail-grid > div:first-child {
+  grid-column: 1 !important;
+  grid-row: 1 / span 2 !important;
+  min-width: 0;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-detail-grid > .tfp-ledger-admin-actions {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  align-self: start !important;
+  margin: 0 !important;
+  padding: 12px !important;
+  border-radius: 10px !important;
+  background: #dfe3e3 !important;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-detail-grid > .tfp-ledger-processor-meta {
+  grid-column: 2 !important;
+  grid-row: 2 !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 12px !important;
+  border-radius: 10px !important;
+  background: #dfe3e3 !important;
+}
+@media (max-width: 767px) {
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-detail-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: auto !important;
+  }
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-detail-grid > div:first-child,
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-detail-grid > .tfp-ledger-admin-actions,
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-detail-grid > .tfp-ledger-processor-meta {
+    grid-column: 1 !important;
+    grid-row: auto !important;
+  }
+}
