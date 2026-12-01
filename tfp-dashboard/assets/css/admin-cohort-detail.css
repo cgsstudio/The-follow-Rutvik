@@ -1343,3 +1343,57 @@ body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-cohort-ros
     margin: 10px 12px 0;
   }
 }
+
+
+/* Roster search belongs in the top grey breadcrumb bar, aligned to its right edge. */
+body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-breadcrumb {
+  position: relative;
+}
+body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-breadcrumb .tfp-admin-cohort-roster-search-top {
+  position: absolute;
+  top: 50%;
+  right: 24px;
+  left: auto;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  width: 198px;
+  height: 34px;
+  margin: 0;
+  transform: translateY(-50%);
+  box-sizing: border-box;
+  background: #fff;
+  border: 1px solid #d5d5d5;
+  border-radius: 6px;
+}
+body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-breadcrumb .tfp-admin-cohort-roster-search-top input {
+  flex: 1 1 auto;
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  padding: 0 9px;
+}
+body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-breadcrumb .tfp-admin-cohort-roster-search-top .tfp-admin-search-png {
+  display: inline-flex;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+}
+body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-breadcrumb .tfp-admin-cohort-roster-search-top .tfp-admin-search-png img {
+  display: block;
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+@media (max-width: 991px) {
+  body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-breadcrumb .tfp-admin-cohort-roster-search-top {
+    position: static;
+    flex: 0 0 150px;
+    width: 150px;
+    height: 32px;
+    margin: 0 0 0 auto;
+    transform: none;
+  }
+}
