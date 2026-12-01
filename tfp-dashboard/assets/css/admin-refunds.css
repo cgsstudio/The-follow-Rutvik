@@ -46,7 +46,7 @@ body.tfp-admin-dashboard-view .tfp-refunds-app{min-height:100vh;background:#f4f4
 
 
 /* Embedded Refund History — unified Payments dashboard styling. */
-body.tfp-admin-payments-view .tfp-refund-dashboard{padding:18px 30px 34px;color:#171717;font-family:var(--tfp-dash-font,"Eudoxus Sans"),sans-serif}
+body.tfp-admin-payments-view .tfp-refund-dashboard{padding:0 30px 34px;color:#171717;font-family:var(--tfp-dash-font,"Eudoxus Sans"),sans-serif}
 body.tfp-admin-payments-view .tfp-refund-filters{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 18px}
 body.tfp-admin-payments-view .tfp-refund-filters select,
 body.tfp-admin-payments-view .tfp-refund-filters input[type="date"]{
