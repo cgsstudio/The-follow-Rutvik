@@ -1397,3 +1397,11 @@ body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-breadcrumb
     transform: none;
   }
 }
+
+
+/* Add the missing full-width divider between the roster empty-state area and pagination. */
+body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-cohort-roster-pagination {
+  width: 100%;
+  border-top: 1px solid #e1e3e4;
+  box-sizing: border-box;
+}
