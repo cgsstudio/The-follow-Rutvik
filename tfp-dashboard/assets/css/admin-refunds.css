@@ -109,7 +109,6 @@ body.tfp-admin-payments-view .tfp-refund-detail-grid strong{color:#222;font-size
 body.tfp-admin-payments-view .tfp-refund-detail-grid span{color:#999;font-size:10px}
 body.tfp-admin-payments-view .tfp-refund-dashboard .tfp-refund-date input{box-sizing:border-box;display:block;width:100%;height:34px;min-height:0;margin:0;padding:0 30px 0 0!important;border:0!important;border-radius:0!important;background-color:transparent!important;background-image:url("https://thefollowproject.com/thefollowprojectstaging/wp-content/uploads/2026/11/Vector-2.png")!important;background-repeat:no-repeat!important;background-position:right 2px center!important;background-size:17px 17px!important;box-shadow:none!important;font:12px var(--tfp-dash-font,"Eudoxus Sans"),sans-serif!important;color:#222!important;}
 body.tfp-admin-payments-view .tfp-refund-dashboard .tfp-refund-date input::-webkit-calendar-picker-indicator{opacity:0!important;width:28px;height:100%;margin:0;cursor:pointer}
-body.tfp-admin-payments-view .tfp-refund-filters>.tfp-refund-date input::-webkit-calendar-picker-indicator{opacity:0!important;width:28px!important;height:100%!important;margin:0!important;cursor:pointer!important}
 @media(max-width:900px){
  body.tfp-admin-payments-view .tfp-refund-dashboard{padding:16px 20px 28px}
  body.tfp-admin-payments-view .tfp-refund-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
