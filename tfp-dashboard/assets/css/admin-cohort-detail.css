@@ -1280,3 +1280,29 @@ body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-cohort-sch
   padding-top: 8px;
   padding-bottom: 8px;
 }
+
+
+/* Roster empty state: center the feedback in the full table body area. */
+body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-cohort-roster-table tbody tr:has(.tfp-admin-roster-empty) {
+  height: 90px;
+}
+body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-cohort-roster-table .tfp-admin-roster-empty {
+  height: 90px !important;
+  padding: 0 16px !important;
+  text-align: center !important;
+  vertical-align: middle !important;
+}
+
+/* Keep the roster search centered horizontally in the top grey breadcrumb bar. */
+body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-cohort-roster-search {
+  left: 50%;
+  right: auto;
+  transform: translateX(-50%);
+}
+@media (max-width: 800px) {
+  body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-cohort-roster-search {
+    left: auto;
+    right: auto;
+    transform: none;
+  }
+}
