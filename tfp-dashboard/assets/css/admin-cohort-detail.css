@@ -1255,3 +1255,17 @@ body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-cohort-sch
     white-space: nowrap;
   }
 }
+
+
+/* Mobile breadcrumb: align its left/right spacing with the cohort content gutter. */
+@media (max-width: 991px) {
+  body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-breadcrumb {
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+  }
+}
