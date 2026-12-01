@@ -521,3 +521,77 @@ body.tfp-admin-payments-view .tfp-ledger-inner .tfp-ledger-stats article.is-refu
 body.tfp-admin-payments-view .tfp-ledger-inner .tfp-ledger-stats article.is-refund strong .woocommerce-Price-amount bdi .woocommerce-Price-currencySymbol{
  color:#e21b2d!important;
 }
+
+
+/* Payments-embedded Transaction Ledger: keep the same global Admin spacing and component styling. */
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content > .tfp-ledger-inner {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--tfp-dash-text, #151411);
+  font-family: var(--tfp-dash-font, "Eudoxus Sans"), sans-serif;
+  box-sizing: border-box;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content > .tfp-ledger-inner .tfp-ledger-filters {
+  gap: var(--tfp-layout-control-gap, 8px);
+  margin: 0 0 var(--tfp-layout-section-gap, 24px);
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content > .tfp-ledger-inner .tfp-ledger-filters select,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content > .tfp-ledger-inner .tfp-ledger-filters input,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content > .tfp-ledger-inner .tfp-ledger-search button {
+  min-height: 38px;
+  height: 38px;
+  border: 1px solid #d0d0d0;
+  border-radius: 7px;
+  background: #fff;
+  color: #222;
+  font: 12px var(--tfp-dash-font, "Eudoxus Sans"), sans-serif;
+  box-shadow: none;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content > .tfp-ledger-inner .tfp-ledger-stats article {
+  min-height: 82px;
+  padding: var(--tfp-layout-card-padding, 16px);
+  border: 1px solid #dedede;
+  border-radius: var(--tfp-dash-radius, 12px);
+  background: #ededed;
+  box-shadow: 0 2px 4px rgba(0,0,0,.06);
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content > .tfp-ledger-inner .tfp-ledger-stats article span {
+  color: #333;
+  font-size: 12px;
+  font-weight: 600;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content > .tfp-ledger-inner .tfp-ledger-stats article strong {
+  color: var(--tfp-dash-teal, #00666e);
+  font-size: clamp(20px, 1.5vw, 24px);
+  font-weight: 800;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content > .tfp-ledger-inner .tfp-ledger-table-card,
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content > .tfp-ledger-inner .tfp-ledger-detail {
+  margin-bottom: var(--tfp-layout-section-gap, 24px);
+  border: 1px solid #d4d4d4;
+  border-radius: var(--tfp-dash-radius, 12px);
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0,0,0,.04);
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content > .tfp-ledger-inner .tfp-ledger-table thead {
+  background: #ededed;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content > .tfp-ledger-inner .tfp-ledger-table th {
+  padding: 12px 10px;
+  color: #171717;
+  font-size: 11px;
+  font-weight: 700;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content > .tfp-ledger-inner .tfp-ledger-table td {
+  padding: 11px 10px;
+  border-top: 1px solid #e5e5e5;
+  color: #333;
+  font-size: 11px;
+}
+@media (max-width: 767px) {
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content > .tfp-ledger-inner .tfp-ledger-filters { margin-bottom: 16px; }
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content > .tfp-ledger-inner .tfp-ledger-stats { gap: 10px; }
+}
