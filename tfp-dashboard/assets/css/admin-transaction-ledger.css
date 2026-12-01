@@ -941,3 +941,29 @@ body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp
   color: #ffffff !important;
   -webkit-text-fill-color: #ffffff !important;
 }
+
+
+/* Final desktop sizing: keep the full Refund button inside the Action column. */
+@media (min-width: 761px) {
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-table th:nth-child(5),
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-table td:nth-child(5) { width: 26% !important; }
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-table th:nth-child(11),
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-table td:nth-child(11) {
+    width: 11.5% !important;
+    min-width: 170px !important;
+    max-width: none !important;
+    white-space: nowrap !important;
+  }
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-table tbody td:last-child {
+    min-width: 170px !important;
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+    white-space: nowrap !important;
+  }
+  body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payments-content .tfp-ledger-inner .tfp-ledger-table tbody td:last-child .tfp-ledger-button {
+    min-width: 58px !important;
+    margin-right: 3px !important;
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+}
