@@ -679,3 +679,28 @@ body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-ledger-table-toolbar 
   font: 500 11px/1.2 "Eudoxus Sans", sans-serif;
   text-decoration: none;
 }
+
+
+/* Restore the missing horizontal divider between the transaction rows and pagination footer. */
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-ledger-table-card .tfp-ledger-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 52px;
+  margin: 0 !important;
+  padding: 12px 14px !important;
+  box-sizing: border-box;
+  border-top: 1px solid #E2E5E6 !important;
+  background: #fff;
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-ledger-table-card .tfp-ledger-pagination > span {
+  margin: 0;
+  color: var(--tfp-dash-muted, #777);
+  font: 400 10px/140% var(--tfp-dash-font-alt, Georgia, serif);
+}
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-ledger-table-card .tfp-ledger-pagination > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
