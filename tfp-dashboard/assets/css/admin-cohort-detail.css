@@ -1269,3 +1269,14 @@ body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-cohort-sch
     box-sizing: border-box;
   }
 }
+
+
+/* Center schedule table content vertically inside every row. */
+body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-cohort-schedule-table th,
+body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-cohort-schedule-table td {
+  vertical-align: middle !important;
+}
+body.tfp-admin-dashboard-view.tfp-admin-cohort-detail-view .tfp-admin-cohort-schedule-table td {
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
