@@ -1158,3 +1158,19 @@ body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-refund-action-icon {
   stroke-linejoin: round !important;
   vertical-align: middle !important;
 }
+
+
+/* Restore the divider above the payout table's informational footer. */
+body.tfp-admin-dashboard-view.tfp-admin-payments-view .tfp-payouts-table-card > .tfp-payouts-table-footer {
+  display: block !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  min-height: 44px !important;
+  margin: 0 !important;
+  padding: 14px 18px !important;
+  border-top: 1px solid #E2E5E6 !important;
+  background: #fff !important;
+  color: #999 !important;
+  font-size: 10px !important;
+  line-height: 1.4 !important;
+}
